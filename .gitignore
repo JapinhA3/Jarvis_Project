@@ -1,0 +1,9 @@
+# Ignorar modelos pesados e áudios temporários
+voice/models/
+voice/*.wav
+# Ignorar logs e memórias privadas do Obsidian
+Jarvis_Vault/
+logs/
+# Ignorar arquivos do sistema
+__pycache__/
+.env
